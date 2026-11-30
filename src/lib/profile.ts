@@ -3,7 +3,7 @@ import type { Profile } from "@/lib/types";
 export const profile: Profile = {
   name: "Roshan Anand",
   handle: "rshn",
-  role: "Software Engineer · Human" ,
+  role: "Software Engineer · Human",
   status: true,
   resume: "https://dub.sh/rshn",
   email: "roshan4nand@gmail.com",
@@ -28,6 +28,9 @@ export const profile: Profile = {
   ],
   now: [
     {
+      spans: [{ text: "21 ·  Still Figuring out" }],
+    },
+    {
       spans: [
         { text: "Chose red pill, got " },
         { text: "Rust", hl: true },
@@ -41,11 +44,6 @@ export const profile: Profile = {
         { text: " — self-host deployment platform" },
       ],
     },
-    {
-      spans: [
-        { text: "Writing this line to simply fill up my portfolio." },
-      ],
-    },
   ],
   skills: [
     { name: "RUST", color: "#FF3E00" },
@@ -54,7 +52,7 @@ export const profile: Profile = {
     { name: "Flutter", color: "#02569B" },
     { name: "Postgresql", color: "#336791" },
     { name: "linux", color: "#FCC624" },
-    {name: "👀 stack doesn't matter right ?", color: "#FFFFFF" },
+    { name: "👀 stack doesn't matter right ?", color: "#FFFFFF" },
   ],
   work: [
     {
