@@ -10,7 +10,7 @@ export const profile: Profile = {
   socials: [
     {
       label: "github",
-      href: "https://github.com/Roshan-anand",
+      href: "https://github.com/rshn-a",
       icon: "github",
     },
     { label: "x", href: "https://x.com/R0SHAN_ANAND", icon: "x" },
